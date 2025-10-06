@@ -1,0 +1,27 @@
+:root {
+  /* Colors */
+  --color-bg: #ffffff;
+  --color-text: #1f2328;
+  --color-border: #eeeeee;
+  --color-surface: #ffffff;
+  --color-bg-muted: #fafafa;
+  --color-text-muted: #666666;
+  --color-text-subtle: #999999;
+  --color-border-muted: #dddddd;
+
+  /* Font size */
+  --text-sm: 14px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+
+  /* Indents */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+}

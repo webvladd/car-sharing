@@ -1,0 +1,26 @@
+@import '@/styles/variables.css';
+
+.ride_card {
+  margin-bottom: var(--space-md);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.trip_date {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-xs);
+}
+
+.disabled_flag {
+  width: 100%;
+  height: 80px;
+  background: var(--color-bg-muted);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-subtle);
+  font-size: var(--text-sm);
+  border: 1px dashed var(--color-border-muted);
+}
